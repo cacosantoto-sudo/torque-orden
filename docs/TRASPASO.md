@@ -34,6 +34,10 @@ con los correos reemplazados.
 4. El nuevo dueño cambia la contraseña de la base (Settings > Database >
    Reset database password), porque el dueño anterior la conocía.
 
+Antes de transferir: si el proyecto tiene conectada la integración de GitHub
+(Settings > Integrations), desconectarla. Y el nuevo dueño no puede tener ya
+2 proyectos Free activos.
+
 La dirección y la clave pública de `config.js` no cambian.
 Guía oficial: https://supabase.com/docs/guides/platform/project-transfer/transfer-ownership
 
